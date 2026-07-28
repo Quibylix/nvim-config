@@ -20,6 +20,7 @@ vim.treesitter.language.register("javascript", { "javascriptreact", "ecma", "ecm
 
 
 require("config.treesitter.install").update(language_parsers)
+require("config.treesitter.query")
 
 local ts_group = vim.api.nvim_create_augroup("NativeTreesitterSetup", { clear = true })
 
