@@ -29,6 +29,8 @@ local server_config = {
   jsonls = {},
   prismals = {},
   gopls = {},
+  oxlint = {},
+  oxfmt = {},
 }
 
 local capabilities = vim.lsp.protocol.make_client_capabilities()
