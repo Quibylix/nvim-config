@@ -12,6 +12,7 @@ local language_parsers = {
   yaml = { url = "https://github.com/tree-sitter-grammars/tree-sitter-yaml" },
   go = { url = "https://github.com/tree-sitter/tree-sitter-go" },
   markdown = { url = "https://github.com/tree-sitter-grammars/tree-sitter-markdown", location = "/tree-sitter-markdown" },
+  astro = { url = "https://github.com/virchau13/tree-sitter-astro" }
 }
 
 vim.treesitter.language.register("bash", { "env" })

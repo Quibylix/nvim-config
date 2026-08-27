@@ -25,6 +25,7 @@ return {
       html = { "prettierd", stop_after_first = true },
       json = { "prettierd", stop_after_first = true },
       jsonc = { "prettierd", stop_after_first = true },
+      astro = { "prettierd", stop_after_first = true },
       yaml = { "prettierd", stop_after_first = true },
       markdown = { "prettierd", stop_after_first = true },
       c = { "clang-format", stop_after_first = true },

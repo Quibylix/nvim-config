@@ -20,3 +20,4 @@ queries/*
 !queries/vim/
 !queries/vimdoc/
 !queries/yaml/
+!queries/astro
