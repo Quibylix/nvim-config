@@ -11,6 +11,5 @@ return {
       { "<leader>ca", "<cmd>LspUI code_action<cr>", { "n", "v" } },
       { "<leader>rf", "<cmd>LspUI reference<cr>",   { "n", "v" } },
     },
-    version = "a8f0720168e48561d0f22c418a225ca8933fc258"
   }
 }

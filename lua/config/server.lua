@@ -86,9 +86,7 @@ local server_config = {
   },
 }
 
-local capabilities = vim.lsp.protocol.make_client_capabilities()
 for server_name, server_opts in pairs(server_config) do
-  server_opts.capabilities = capabilities
   vim.lsp.config[server_name] = server_opts
   vim.lsp.enable(server_name)
 end
