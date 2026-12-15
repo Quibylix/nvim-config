@@ -17,10 +17,10 @@ return {
     version = "*",
     event = "VeryLazy",
     config = function()
-      vim.api.nvim_set_keymap('n', 's', '<Plug>(nvim-surround-normal)', { noremap = true, silent = true })
-      vim.api.nvim_set_keymap('v', 's', '<Plug>(nvim-surround-visual)', { noremap = true, silent = true })
-      vim.api.nvim_set_keymap('n', 'sd', '<Plug>(nvim-surround-delete)', { noremap = true, silent = true })
-      vim.api.nvim_set_keymap('n', 'sc', '<Plug>(nvim-surround-change)', { noremap = true, silent = true })
+      vim.api.nvim_set_keymap('n', '<leader>s', '<Plug>(nvim-surround-normal)', { noremap = true, silent = true })
+      vim.api.nvim_set_keymap('v', '<leader>s', '<Plug>(nvim-surround-visual)', { noremap = true, silent = true })
+      vim.api.nvim_set_keymap('n', '<leader>sd', '<Plug>(nvim-surround-delete)', { noremap = true, silent = true })
+      vim.api.nvim_set_keymap('n', '<leader>sc', '<Plug>(nvim-surround-change)', { noremap = true, silent = true })
     end,
   }
 }
